@@ -33,7 +33,7 @@
 
 <header class="site-header">
   <div class="mx-auto max-w-6xl px-4 flex items-center gap-4 py-3">
-    <a href="./" class="shrink-0" aria-label="EmploymentPass.my home">
+    <a href="./" class="shrink-0 logo-link" aria-label="EmploymentPass.my home" title="EmploymentPass.my — home">
       <img src="static/img/logo.png?v=1" alt="Employment Pass Malaysia" class="h-11 w-auto">
     </a>
     <nav class="main-nav" aria-label="Main">
@@ -86,6 +86,7 @@
     <button id="menuBtn" class="menu-btn" type="button" aria-label="Open menu">☰</button>
   </div>
   <nav id="mobileNav" class="mobile-nav" aria-label="Mobile">
+    <a href="./">Home</a>
     
     <p class="mobile-cluster">Guides</p>
     <a href="employment-pass-malaysia/">Employment Pass: Complete Guide</a><a href="employment-pass-categories-salary/">Categories &amp; Salary Thresholds</a><a href="employment-pass-application-status/">Application Status Stages</a><a href="employment-pass-fees-processing-time/">Fees &amp; Official Processing Times</a><a href="employment-pass-rejected-appeal/">Rejected? Appeal Guide</a>
@@ -111,20 +112,25 @@
 
 <main>
 <section class="hero">
-  <div class="mx-auto max-w-6xl px-4 py-11 md:py-14">
+  <div class="mx-auto max-w-6xl px-4 py-10 md:py-12">
     <span class="chip">Updated for the 1 June 2026 salary policy</span>
-    <h1 class="text-3xl md:text-4xl mt-3 max-w-3xl">Malaysia Employment Pass, explained clearly — for expats and the HR teams who file for them.</h1>
-    <p class="mt-4 text-base text-slate-200 max-w-2xl">An Employment Pass is Malaysia's work pass for a foreign professional hired by a Malaysian employer. Only the employer can apply, through ESD, MDEC or MIDA. From 1 June 2026 the basic salary must be at least RM5,000 a month — RM20,000 for Category I.</p>
+    <h1 class="text-3xl md:text-4xl mt-3 max-w-3xl">Malaysia <span class="hl">Employment Pass</span>, explained clearly — for expats and the HR teams who file for them.</h1>
+    <p class="lead mt-4 text-base text-slate-200 max-w-2xl">An Employment Pass is Malaysia's work pass for a foreign professional hired by a Malaysian employer. Only the employer can apply, through ESD, MDEC or MIDA. From 1 June 2026 the basic salary must be at least RM5,000 a month — RM20,000 for Category I.</p>
     <div class="mt-5 flex flex-wrap gap-3">
       <a href="salary-category-checker/" class="btn-red">Check my salary category</a>
       <a href="how-to-apply-employment-pass/" class="btn-ghost">How to apply, step by step</a>
     </div>
     <div class="mt-6 grid gap-3 sm:grid-cols-3 max-w-3xl">
-      <div class="rounded-2xl bg-white/10 border border-white/20 p-4"><p class="text-xl font-extrabold">RM20,000+</p><p class="text-sm text-slate-200">Category I — up to 10 years</p></div>
-      <div class="rounded-2xl bg-white/10 border border-white/20 p-4"><p class="text-xl font-extrabold">RM10,000–19,999</p><p class="text-sm text-slate-200">Category II — up to 10 years, succession plan</p></div>
-      <div class="rounded-2xl bg-white/10 border border-white/20 p-4"><p class="text-xl font-extrabold">RM5,000–9,999</p><p class="text-sm text-slate-200">Category III — up to 5 years, succession plan</p></div>
+      <div class="cat-card p-4"><p class="text-xl font-extrabold">RM20,000+</p><p class="text-sm text-slate-200">Category I — up to 10 years</p></div>
+      <div class="cat-card p-4"><p class="text-xl font-extrabold">RM10,000–19,999</p><p class="text-sm text-slate-200">Category II — up to 10 years, succession plan</p></div>
+      <div class="cat-card p-4"><p class="text-xl font-extrabold">RM5,000–9,999</p><p class="text-sm text-slate-200">Category III — up to 5 years, succession plan</p></div>
     </div>
     <p class="mt-3 text-xs text-slate-300">Basic salary only — allowances and bonuses do not count. Manufacturing Category III starts at RM7,000.</p>
+    <p class="mt-3 text-xs font-semibold text-slate-200 flex flex-wrap gap-x-5 gap-y-1">
+      <span>✓ 25 source-checked guides</span>
+      <span>✓ 264 questions answered</span>
+      <span>✓ Checked against ESD · MDEC · MIDA · TalentCorp</span>
+    </p>
   </div>
 </section>
 
@@ -209,7 +215,7 @@
 <footer class="site-footer">
   <div class="mx-auto max-w-6xl px-4 py-10 grid gap-8 md:grid-cols-4">
     <div class="md:col-span-2">
-      <img src="static/img/logo.png?v=1" alt="Employment Pass Malaysia" class="h-10 w-auto bg-white rounded px-2 py-1">
+      <a href="./" class="logo-link inline-block" aria-label="EmploymentPass.my home"><img src="static/img/logo.png?v=1" alt="Employment Pass Malaysia" class="h-10 w-auto bg-white rounded px-2 py-1"></a>
       <p class="mt-4 text-sm text-slate-300 max-w-md">Independent, source-checked guides to Malaysia's Employment Pass — written for expatriates, families and the HR teams who file for them. Every figure is checked against ESD, MDEC, MIDA or TalentCorp and dated.</p>
     </div>
     <div>
